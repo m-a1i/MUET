@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MUET - Student Life</title>
+    <meta name="description" content="Discover vibrant campus life and extracurricular opportunities at Mehran University">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">
+                <img src="img/main-logo.png" alt="Muet-logo">
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="programs.html" class="nav-link">Programs & Courses</a></li>
+                <li><a href="student-life.html" class="nav-link active">Student Life</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="student-life" class="page active">
+            <div class="student-life-header">
+                <div class="container">
+                    <h1>Student Life</h1>
+                    <p>Discover vibrant campus life and extracurricular opportunities</p>
+                </div>
+            </div>
+
+            <div class="container">
+                <div class="clubs-grid" id="clubsGrid">
+                    <div class="club-card">
+                        <img src="https://picsum.photos/seed/acm/400/200.jpg" alt="ACM Student Chapter">
+                        <div class="club-card-body">
+                            <h3>ACM Student Chapter</h3>
+                            <p>Promoting computing and technology through workshops, competitions, and seminars.</p>
+                            <button class="join-btn" onclick="document.getElementById('interests').value = 'Interested in ACM Student Chapter'; document.getElementById('interestForm').scrollIntoView({ behavior: 'smooth' });">Join Interest</button>
+                        </div>
+                    </div>
+                    </div>
+
+                <div class="interest-form">
+                    <h2>Join Our Interest List</h2>
+                    <p>Tell us about your interests and we'll keep you updated on relevant activities</p>
+                    <form id="interestForm">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required>
+                            <span class="error-message">Please enter your name</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                            <span class="error-message">Please enter a valid email</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="program">Program of Interest *</label>
+                            <select id="program" name="program" required>
+                                <option value="">Select a program</option>
+                                <option value="computer">Computer Engineering</option>
+                                <option value="electrical">Electrical Engineering</option>
+                                <option value="mechanical">Mechanical Engineering</option>
+                                <option value="civil">Civil Engineering</option>
+                                <option value="chemical">Chemical Engineering</option>
+                            </select>
+                            <span class="error-message">Please select a program</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="interests">Areas of Interest</label>
+                            <textarea id="interests" name="interests" placeholder="Tell us about your interests..."></textarea>
+                        </div>
+                        <button type="submit" class="join-btn">Submit Interest</button>
+                        <div class="success-message">
+                            Thank you for your interest! We'll be in touch soon.
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About MUET</h3>
+                    <p style="color: var(--text-secondary);">
+                        Mehran University of Engineering and Technology is a public university located in Jamshoro, Sindh, Pakistan.
+                    </p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#">Admissions</a></li>
+                        <li><a href="#">Academics</a></li>
+                        <li><a href="#">Research</a></li>
+                        <li><a href="#">Campus Life</a></li>
+                        <li><a href="#">Alumni</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Programs</h3>
+                    <ul>
+                        <li><a href="#">Undergraduate Programs</a></li>
+                        <li><a href="#">Graduate Programs</a></li>
+                        <li><a href="#">PhD Programs</a></li>
+                        <li><a href="#">Short Courses</a></li>
+                        <li><a href="#">Online Programs</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Jamshoro, Sindh, Pakistan</li>
+                        <li><i class="fas fa-phone"></i> +92 (22) 2772250</li>
+                        <li><i class="fas fa-envelope"></i> info@muet.edu.pk</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Mehran University of Engineering & Technology. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

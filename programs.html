@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MUET - Programs & Courses</title>
+    <meta name="description" content="Explore undergraduate and graduate engineering programs at Mehran University">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">
+                <img src="img/main-logo.png" alt="Muet-logo">
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="programs.html" class="nav-link active">Programs & Courses</a></li>
+                <li><a href="student-life.html" class="nav-link">Student Life</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="programs" class="page active">
+            <div class="programs-header">
+                <div class="container">
+                    <h1>Programs & Courses</h1>
+                    <p>Explore our diverse range of undergraduate and graduate programs</p>
+                </div>
+            </div>
+
+            <div class="container">
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">All Programs</button>
+                    <button class="filter-btn" data-filter="undergraduate">Undergraduate</button>
+                    <button class="filter-btn" data-filter="graduate">Graduate</button>
+                </div>
+
+                <div class="programs-grid" id="programsGrid">
+                    <div class="program-card" data-level="undergraduate">
+                        <div class="program-card-header"><h3>Computer Engineering</h3></div>
+                        <div class="program-card-body">
+                            <span class="level">Undergraduate</span>
+                            <p>Comprehensive program covering software development, hardware design, and computer systems.</p>
+                            <h4 style="margin-top: 1rem; margin-bottom: 0.5rem;">Key Courses:</h4>
+                            <ul class="course-list">
+                                <li>Data Structures & Algorithms</li>
+                                <li>Computer Architecture</li>
+                                <li>Operating Systems</li>
+                            </ul>
+                        </div>
+                    </div>
+                    </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About MUET</h3>
+                    <p style="color: var(--text-secondary);">
+                        Mehran University of Engineering and Technology is a public university located in Jamshoro, Sindh, Pakistan.
+                    </p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#">Admissions</a></li>
+                        <li><a href="#">Academics</a></li>
+                        <li><a href="#">Research</a></li>
+                        <li><a href="#">Campus Life</a></li>
+                        <li><a href="#">Alumni</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Programs</h3>
+                    <ul>
+                        <li><a href="#">Undergraduate Programs</a></li>
+                        <li><a href="#">Graduate Programs</a></li>
+                        <li><a href="#">PhD Programs</a></li>
+                        <li><a href="#">Short Courses</a></li>
+                        <li><a href="#">Online Programs</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Jamshoro, Sindh, Pakistan</li>
+                        <li><i class="fas fa-phone"></i> +92 (22) 2772250</li>
+                        <li><i class="fas fa-envelope"></i> info@muet.edu.pk</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Mehran University of Engineering & Technology. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
